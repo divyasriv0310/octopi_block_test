@@ -1,0 +1,8 @@
+repo_url: "https://github.com/githubtraining/secret-scanning-example"
+risk_threshold: 70
+
+weights:
+  aws_key: 30
+  private_key: 70
+  env_file: 30
+  ci_config: 20
